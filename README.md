@@ -4,7 +4,7 @@
 
 ## Quick start — TL;DR
 
-1. [Download the plugin ZIP — Windows, macOS and Linux](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.3/AdvancedCabin-Plugin-all-platforms.zip).
+1. [Download the plugin ZIP — Windows, macOS and Linux](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/AdvancedCabin-Plugin-all-platforms.zip).
 2. Close X-Plane.
 3. Extract the ZIP and put the **AdvancedCabin** folder into **X-Plane 12/Resources/plugins/**.
 4. Start your supported **A319/A320/A321**. Allow up to **about one minute** for the seats to appear.
@@ -16,14 +16,14 @@ Already have a cabin livery? Put its **advanced cabin** folder into **Aircraft/<
 Advanced Cabin adds configurable passenger seats, overhead panels, oxygen masks,
 an enhanced FAP and AnyAirline seatback IFE to X-Plane 12.
 
-[Download version 1.0.3](https://github.com/filipchudoba/AdvancedCabin/releases/tag/v1.0.3)
+[Download version 1.0.4](https://github.com/filipchudoba/AdvancedCabin/releases/tag/v1.0.4)
  · [AnyAirline IFE provider](https://anyairline.app/)
 
 > **Loading seats:** Seats may take up to about **one minute** to appear in X-Plane. Please allow the cabin to finish loading.
 
 ## Before downloading
 
-Version 1.0.3 prepares your supported **A319/A320/A321 aircraft automatically**
+Version 1.0.4 prepares your supported **A319/A320/A321 aircraft automatically**
 at X-Plane startup. Put the complete AdvancedCabin folder in Resources/plugins.
 Cockpit controls are merged into the installed model without an exact cockpit
 hash. Folder names do not identify aircraft versions. Local reference updater
@@ -40,12 +40,12 @@ and downloadable releases.
 
 ## Downloads
 
-- [Native X-Plane plugin — all operating systems](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.3/AdvancedCabin-Plugin-all-platforms.zip)
-- [PSD paintkit](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.0/Advanced-Cabin-Paintkit.zip)
-- [Cabin Studio — Windows x64](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.0/Cabin-Studio-windows-x64.zip)
-- [Cabin Studio — Linux x64](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.0/Cabin-Studio-linux-x64.zip)
-- [Cabin Studio — macOS Apple Silicon](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.0/Cabin-Studio-macos-arm64.zip)
-- [Cabin Studio — macOS Intel](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.0/Cabin-Studio-macos-x64.zip)
+- [Native X-Plane plugin — all operating systems](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/AdvancedCabin-Plugin-all-platforms.zip)
+- [PSD paintkit](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/Advanced-Cabin-Paintkit.zip)
+- [Cabin Studio — Windows x64](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/Cabin-Studio-windows-x64.zip)
+- [Cabin Studio — Linux x64](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/Cabin-Studio-linux-x64.zip)
+- [Cabin Studio — macOS Apple Silicon](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/Cabin-Studio-macos-arm64.zip)
+- [Cabin Studio — macOS Intel](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.4/Cabin-Studio-macos-x64.zip)
 
 <a href="https://buymeacoffee.com/filipchudoba"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Support the project — Buy Me a Coffee" height="40"></a>
 
