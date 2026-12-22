@@ -1,11 +1,13 @@
 # Advanced Cabin
 
+> **Use at your own risk.** Compatibility with your aircraft or its version is not guaranteed.
+
 ## Quick start — TL;DR
 
 1. [Download the plugin ZIP — Windows, macOS and Linux](https://github.com/filipchudoba/AdvancedCabin/releases/download/v1.0.3/AdvancedCabin-Plugin-all-platforms.zip).
 2. Close X-Plane.
 3. Extract the ZIP and put the **AdvancedCabin** folder into **X-Plane 12/Resources/plugins/**.
-4. Start your supported **A319/A320/A321**. Allow up to **about one minute** for the seats to appear.
+4. Start your supported **developer A319/A320/A321**. Allow up to **about one minute** for the seats to appear.
 
 **That's it.** Aircraft setup is automatic. You do not need Cabin Studio, Blender or Python to use the plugin.
 
@@ -21,7 +23,7 @@ an enhanced FAP and AnyAirline seatback IFE to X-Plane 12.
 
 ## Before downloading
 
-Version 1.0.3 prepares supported **A319/A320/A321 aircraft automatically**
+Version 1.0.3 prepares supported **developer A319/A320/A321 aircraft automatically**
 at X-Plane startup. Put the complete AdvancedCabin folder in Resources/plugins.
 Cockpit controls are merged into the installed model without an exact cockpit
 hash. Folder names do not identify aircraft versions. Local reference updater
@@ -74,9 +76,9 @@ install or link Blender, Python or Node.js. The native plugin contains none of
 those programs. The paintkit has 4K source artwork; texture resolution is not
 part of the livery folder name.
 
-**Compatibility:** A319/A320/A321 for X-Plane 12. The plugin prepares
+**Compatibility:** developer A319/A320/A321 for X-Plane 12. The plugin prepares
 supported aircraft automatically at simulator startup, with verified backups.
-Cockpit integration preserves the installed aircraft model and appends Advanced
+Cockpit integration preserves the installed developer model and appends Advanced
 Cabin controls structurally, without requiring an exact cockpit file hash.
 Aircraft folder names are not version numbers. Local updater metadata identifies
 our reference installations as A319 v1.11, A320 v1.3.2 and A321 v1.9.
@@ -115,7 +117,7 @@ only the downloaded app/plugin you trust through normal OS security controls.
 ### Aircraft detection and first start
 
 Start X-Plane normally after installing the complete plugin folder. Advanced
-Cabin detects supported aircraft under `Aircraft`, prepares their object
+Cabin detects supported developer aircraft under `Aircraft`, prepares their object
 attachments, click regions and sound integration, and backs up original files.
 No external installer, Blender or Python is needed. No automatic aircraft reload
 is performed. Choose the aircraft and allow its cabin to finish loading.
@@ -237,7 +239,7 @@ layout in Studio when creating a different cabin.
 
 | Field | Meaning |
 | --- | --- |
-| `equipment.seats.family` | `0` original; `1` Type 1; `2` lowcost small table; `3` lowcost inset table |
+| `equipment.seats.family` | `0` original developer; `1` Type 1; `2` lowcost small table; `3` lowcost inset table |
 | `equipment.seats.ife` | `0` none; `1` modern touch screen; `2` classic buttons. Economy IFE requires Type 1 |
 | `equipment.seats.live` | Live AnyAirline feed for installed seat screens |
 | `equipment.overhead.style` | `-1` auto; `0` original; `1` Classic CEO; `2` CEO/NEO; `3` Latest NEO |
@@ -263,7 +265,7 @@ remains aircraft system information.
 - **Reload saved layout / Discard draft changes:** discard the layout draft.
   This does not reset oxygen masks.
 - **Display:** screen-saver settings and display behavior.
-- **Maintenance:** repack oxygen masks and perform the supported
+- **Maintenance:** repack oxygen masks and perform the supported developer
   passenger-oxygen reset. Manual **MASK MAN ON** and automatic aircraft triggers
   latch deployment. Repacking is the maintenance action that puts them back.
 - **AnyAirline / Help:** IFE provider connection help.
@@ -305,7 +307,7 @@ See FAP help and [AnyAirline Guides](https://anyairline.app/guides) for more con
 
 | Symptom | Check |
 | --- | --- |
-| No cabin changes | Aircraft installation status, supported aircraft version, plugin enabled, correct folder nesting, no duplicate runtime |
+| No cabin changes | Aircraft installation status, supported developer version, plugin enabled, correct folder nesting, no duplicate runtime |
 | Wrong livery colors | Selected external livery; exact `objects/advanced cabin` path; include textures, not only JSON |
 | White seats | Complete repaired plugin; missing texture messages in `Log.txt`. This revision fixes paths with spaces/Unicode |
 | Very low FPS in the first native preview | Replace with this repaired build while X-Plane is closed; the expensive renderer array-copy path is removed |
